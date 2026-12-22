@@ -2,7 +2,7 @@
 
 > 高等密碼學 期末專題（類型：Implementation Result + Security Enhancement）
 >
-> 📄 技術報告：`<PDF 連結>`　🎬 展示影片：`<YouTube 不公開連結>`
+>展示影片：`https://youtu.be/fdp1j6-fTKM`
 
 ## 1. 研究目的
 
