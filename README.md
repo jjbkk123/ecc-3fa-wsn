@@ -140,8 +140,6 @@ python scripts/benchmark.py         # 效能量測，產生 results/benchmark.md
 - 協定設計出自上述 Huang（2024）論文，依 CC BY 4.0 引用。
 - 第三方套件：`cryptography`（Apache-2.0/BSD）、`pytest`（MIT）、`matplotlib`（PSF-based）。
 - AI 協助：`<AI 使用聲明 
-•  
-12 / 13 
 • 本專題使用 Anthropic 的 Claude 作為輔助工具，使用範圍如下： 
 •  
 • 選題：由 AI 建議參考論文 Huang (2024)，本人確認其符合課程主題與 SCI/SCIE 期刊的要求後
